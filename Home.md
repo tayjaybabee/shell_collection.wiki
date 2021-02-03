@@ -9,4 +9,4 @@ These scripts were created to allow automated installs of plugins that have a le
 * PyEnv Installer:
     - **Filepath**: [shell_collection/installers/PyEnv/install_pyenv.sh](https://github.com/tayjaybabee/shell_collection/blob/master/installers/PyEnv/install_pyenv.sh)
     - **Added in Ver**: Development/Alpha/v1.0
-    - **Wiki Page**: [Click here.](https://github.com/tayjaybabee/shell_collection/wiki/pyenv_installer)
+    - **Wiki Page**: [Click here.](https://github.com/tayjaybabee/shell_collection/wiki/PyEnv-Installer)
