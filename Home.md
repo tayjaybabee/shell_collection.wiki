@@ -21,4 +21,4 @@ To reference other parts of a document.
 
 ## Usage
 
-If you want to know why you'd use this [see here](##-Why?)
+If you want to know why you'd use this [see here](#-Reference-Anchor-Links)
